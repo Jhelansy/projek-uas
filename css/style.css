@@ -1,0 +1,478 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f8ff;
+    min-height: 100vh;
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* Judul */
+.title {
+    text-align: center;
+    color: #1565c0;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+}
+
+/* Tombol Tambah */
+.btn-tambah {
+    display: inline-block;
+    background: #1976d2;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.btn-tambah:hover {
+    background: #0d47a1;
+    transform: translateY(-2px);
+}
+
+/* Garis */
+hr {
+    border: none;
+    height: 2px;
+    background: #dbeafe;
+    margin-bottom: 30px;
+}
+
+/* Grid Menu */
+.menu-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* Card */
+.menu-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Gambar */
+.menu-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Nama Menu */
+.menu-name {
+    padding: 15px 20px 5px;
+    color: #0d47a1;
+    font-size: 1.3rem;
+}
+
+/* Harga */
+.menu-price {
+    padding: 0 20px;
+    color: #1976d2;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Tombol Aksi */
+.menu-action {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 20px 20px;
+}
+
+.menu-action a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Detail */
+.btn-detail {
+    background: #0288d1;
+}
+
+.btn-detail:hover {
+    background: #01579b;
+}
+
+/* Edit */
+.btn-edit {
+    background: #43a047;
+}
+
+.btn-edit:hover {
+    background: #2e7d32;
+}
+
+/* Hapus */
+.btn-delete {
+    background: #e53935;
+}
+
+.btn-delete:hover {
+    background: #b71c1c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .title {
+        font-size: 2rem;
+    }
+
+    .menu-action {
+        flex-direction: column;
+    }
+
+    .menu-action a {
+        text-align: center;
+    }
+}
+
+
+
+/* ========================= */
+/* DASHBOARD ADMIN */
+/* ========================= */
+
+.header {
+    background: linear-gradient(135deg, #1565c0, #42a5f5);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    font-size: 2rem;
+}
+
+/* Card Dashboard */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Statistik */
+.card h2 {
+    color: #1565c0;
+    margin-bottom: 10px;
+}
+
+.card h1 {
+    color: #0d47a1;
+    font-size: 3rem;
+}
+
+/* Tombol */
+.btn {
+    display: inline-block;
+    background: #1976d2;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0d47a1;
+    transform: translateY(-2px);
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th {
+    background: #1976d2;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+table tr:nth-child(even) {
+    background: #f8fbff;
+}
+
+table tr:hover {
+    background: #e3f2fd;
+}
+
+/* Gambar Tabel */
+table img {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Link Aksi */
+table td a {
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 3px;
+}
+
+/* Detail */
+table td a[href*="detail"] {
+    color: #0288d1;
+}
+
+/* Edit */
+table td a[href*="edit"] {
+    color: #2e7d32;
+}
+
+/* Hapus */
+table td a[href*="hapus"] {
+    color: #d32f2f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .card h1 {
+        font-size: 2rem;
+    }
+}
+
+
+/* ========================= */
+/* HALAMAN DETAIL MODERN */
+/* ========================= */
+.detail-card {
+    max-width: 900px;
+    margin: 50px auto;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .1);
+}
+
+.detail-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.detail-content {
+    padding: 30px;
+}
+
+.detail-title {
+    color: #1565c0;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.detail-price {
+    display: inline-block;
+    background: #e3f2fd;
+    color: #1565c0;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.detail-description {
+    color: #555;
+    line-height: 1.8;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.btn-kembali {
+    display: inline-block;
+    background: linear-gradient(135deg, #1976d2, #42a5f5);
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn-kembali:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(25, 118, 210, .4);
+}
+
+/* Responsive */
+@media(max-width:768px) {
+    .detail-image {
+        height: 250px;
+    }
+
+    .detail-title {
+        font-size: 1.5rem;
+    }
+
+    .detail-price {
+        font-size: 1.1rem;
+    }
+
+    .detail-content {
+        padding: 20px;
+    }
+}
+
+
+
+/* ========================= */
+/* FORM TAMBAH MENU */
+/* ========================= */
+
+.form-card {
+    max-width: 700px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-title {
+    text-align: center;
+    color: #1565c0;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #1976d2;
+    box-shadow: 0 0 5px rgba(25, 118, 210, 0.3);
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.form-action {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-simpan {
+    background: #1976d2;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-simpan:hover {
+    background: #0d47a1;
+}
+
+.btn-batal {
+    background: #e53935;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-batal:hover {
+    background: #b71c1c;
+}
+
+
+/* ========================= */
+/* EDIT MENU */
+/* ========================= */
+
+.preview-image {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #1976d2;
+    margin-top: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+}
